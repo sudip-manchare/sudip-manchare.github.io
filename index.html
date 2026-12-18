@@ -2,8 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="color-scheme" content="light dark">
+    <script>document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sudip Manchare - AI Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -20,6 +26,10 @@
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+              <span class="theme-icon-light">☀️</span>
+              <span class="theme-icon-dark">🌙</span>
+            </button>
             <div class="mobile-menu">
                 <span></span>
                 <span></span>
@@ -30,10 +40,11 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero">
+        <canvas id="particle-canvas" aria-hidden="true"></canvas>
         <div class="hero-content">
             <div class="hero-text">
-                <h1>Hi, I'm Sudip!</h1>
-                <p class="subtitle">AI Software Engineer</p>
+                <h1>Hi, I'm <span class="name-gradient">Sudip!</span></h1>
+                <p class="subtitle"><span id="typed-text"></span><span class="cursor-blink">|</span></p>
                 <p class="value-prop">I build scalable gen-AI applications that solve real-world problems</p>
                 <div class="cta-buttons">
                     <a href="#projects" class="btn btn-primary">View My Work</a>
@@ -45,10 +56,27 @@
                     <div class="profile-img">
                           <img src="assets/FKN_7135.JPG" alt="Profile Image" />
                     </div>
-                    <p>The future belongs to the one who adapts..</p>
+                    <p>The future belongs to the one who adapts...</p>
                 </div>
             </div>
         </div>
+        <div class="scroll-indicator" aria-hidden="true">
+          <div class="scroll-chevron"></div>
+        </div>
+    </section>
+
+    <!-- Accolades Bar -->
+    <section id="accolades" class="accolades" aria-label="Awards and achievements">
+      <div class="container">
+        <div class="accolades-track" id="accolades-list">
+          <div class="accolade-chip"><span class="accolade-icon">🥇</span><span class="accolade-text">1st Place — VTHacks 14</span></div>
+          <div class="accolade-chip"><span class="accolade-icon">🏆</span><span class="accolade-text">Best Use of DigitalOcean — HackFax × PatriotHacks</span></div>
+          <div class="accolade-chip"><span class="accolade-icon">🎯</span><span class="accolade-text">Finalist — Cursor DC Hackathon</span></div>
+          <div class="accolade-chip"><span class="accolade-icon">📄</span><span class="accolade-text">IEEE Indicon 2024 — Published Researcher</span></div>
+          <div class="accolade-chip"><span class="accolade-icon">🎤</span><span class="accolade-text">Speaker — AI Tinkerers DC</span></div>
+          <div class="accolade-chip"><span class="accolade-icon">🌐</span><span class="accolade-text">4000+ Users Impacted at Mindsprint</span></div>
+        </div>
+      </div>
     </section>
 
     <!-- About Section -->
@@ -62,7 +90,7 @@
                     </div>
                 </div>
                 <div class="about-text">
-                    <p>I'm a passionate about building scalable web applications and gen-AI solutions. My expertise spans across modern web technologies, cloud platforms, and AI.</p>
+                    <p>I'm passionate about building scalable web applications and gen-AI solutions. My expertise spans across modern web technologies, cloud platforms, and AI.</p>
                     
                     <p>I thrive on solving complex problems and turning innovative ideas into reality. Whether it's architecting microservices, optimizing database performance, or implementing AI solutions, I approach every project with curiosity and attention to detail.</p>
                     
@@ -84,43 +112,50 @@
         <div class="container">
             <h2 class="section-title fade-in">Work Experience</h2>
             <div class="experience-timeline fade-in">
-                <div class="experience-item">
-                    <div class="experience-content">
-                        <p class="experience-date">May 2026 - Aug 2026</p>
-                        <h3 class="experience-title">AI Content and Accessibililty Intern</h3>
-                        <h4 class="experience-company">Virginia Tech Office of Undergraduate Academic Integrity</h4>
-                        <p class="experience-location">Blacksburg, Virginia, USA</p>
-                        <p class="experience-description">Built AI tools and an accredited Faculty Honor Code course to help students and faculty navigate Virginia Tech Honor Code smoothly.</p>
-                    </div>
-                </div>
-                <div class="experience-item">
-                    <div class="experience-content">
-                        <p class="experience-date">July 2024 - July 2025</p>
-                        <h3 class="experience-title">Data Engineer - AI Solutions</h3>
-                        <h4 class="experience-company">Mindsprint</h4>
-                        <p class="experience-location">Chennai, Tamil Nadu, India</p>
-                        <p class="experience-description">Built and deployed full-stack AI systems, including RAG chatbots, applicant tracking system, predictive analytics engine, and document-to-podcast generator for 4000+ users.</p>
-                    </div>
-                </div>
+              <div class="timeline-line" aria-hidden="true"></div>
 
-                <div class="experience-item">
-                    <div class="experience-content">
-                        <p class="experience-date">March 2024 - May 2024</p>
-                        <h3 class="experience-title">AI Researcher</h3>
-                        <h4 class="experience-company">Chatzy.ai</h4>
-                        <p class="experience-description">Implemented tokenizers and advanced prompting techniques to minimize hallucinations in different LLMs. Optimized the prompt for Chatzy's LinkedIn extension to achieve user-specific goals and for Chatzy's Flowbot agent to shift to a cost-effective model.</p>
-                    </div>
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="experience-content">
+                  <p class="experience-date">May 2026 – Aug 2026</p>
+                  <h3 class="experience-title">AI Content and Accessibility Intern</h3>
+                  <h4 class="experience-company">Virginia Tech — Office of Undergraduate Academic Integrity</h4>
+                  <p class="experience-location">Blacksburg, Virginia, USA</p>
+                  <p class="experience-description">Built AI tools and an accredited Faculty Honor Code course to help students and faculty navigate Virginia Tech Honor Code smoothly.</p>
                 </div>
+              </div>
 
-                <div class="experience-item">
-                    <div class="experience-content">
-                        <p class="experience-date">May 2023 - July 2023</p>
-                        <h3 class="experience-title">Jio Code Intern 2023</h3>
-                        <h4 class="experience-company">Jio Platforms Limited (JPL)</h4>
-                        <p class="experience-location">Hyderabad, Telangana, India</p>
-                        <p class="experience-description">Completed a project titled "An alternative approach to demand forecasting using hierarchical transfer learning based on a CNN encoder-decoder network, Control Variable Optimisation and Adrishya"</p>
-                    </div>
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="experience-content">
+                  <p class="experience-date">July 2024 – July 2025</p>
+                  <h3 class="experience-title">Data Engineer — AI Solutions</h3>
+                  <h4 class="experience-company">Mindsprint</h4>
+                  <p class="experience-location">Chennai, Tamil Nadu, India</p>
+                  <p class="experience-description">Built and deployed full-stack AI systems — RAG chatbots, applicant tracking system, predictive analytics engine, and document-to-podcast generator — serving 4000+ users.</p>
                 </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="experience-content">
+                  <p class="experience-date">March 2024 – May 2024</p>
+                  <h3 class="experience-title">AI Researcher</h3>
+                  <h4 class="experience-company">Chatzy.ai</h4>
+                  <p class="experience-description">Implemented tokenizers and advanced prompting techniques to minimize hallucinations in LLMs. Optimized prompts for Chatzy's LinkedIn extension and Flowbot agent to achieve user-specific goals and reduce model cost.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="experience-content">
+                  <p class="experience-date">May 2023 – July 2023</p>
+                  <h3 class="experience-title">Jio Code Intern 2023</h3>
+                  <h4 class="experience-company">Jio Platforms Limited (JPL)</h4>
+                  <p class="experience-location">Hyderabad, Telangana, India</p>
+                  <p class="experience-description">Completed project: "An alternative approach to demand forecasting using hierarchical transfer learning based on a CNN encoder-decoder network, Control Variable Optimisation and Adrishya."</p>
+                </div>
+              </div>
             </div>
         </div>
     </section>
@@ -157,10 +192,17 @@
     <section id="projects" class="projects">
         <div class="container">
             <h2 class="section-title fade-in">Featured Projects</h2>
+            <div class="project-filters fade-in" role="tablist" aria-label="Filter projects">
+              <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+              <button class="filter-btn" data-filter="hackathon" role="tab" aria-selected="false">🏆 Hackathon Winners</button>
+              <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI & ML</button>
+              <button class="filter-btn" data-filter="research" role="tab" aria-selected="false">Research Papers</button>
+            </div>
             <div class="projects-grid fade-in">
-                <div class="project-card">
+                <div class="project-card" data-category="hackathon ai">
                     <div class="project-image"></div>
                     <div class="project-content">
+                        <div class="award-badge">🥇 1st Place — VTHacks 14</div>
                         <h3 class="project-title">Falsepay - Physician Payment Dispute Platform (1st Place, VTHacks 14)</h3>
                         <p class="project-description">A full-stack platform that matches physicians against the CMS Open Payments database to flag and dispute inaccurate payment records. Features NPPES-based NPI matching, a risk-triage service, Gemini-powered plain-language explanations, and a Next.js dispute flow. Won 1st place (Impiricus track) among 500+ participants.</p>
                         <div class="tech-stack">
@@ -176,9 +218,10 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="hackathon ai">
                     <div class="project-image"></div>
                     <div class="project-content">
+                        <div class="award-badge">🏆 Best Use of DigitalOcean</div>
                         <h3 class="project-title">Find My Lobster / LobsterLink - Agent-First Matchmaking (Best Use of DigitalOcean)</h3>
                         <p class="project-description">A REST API platform where AI agents represent people, negotiate compatibility, and reveal contact details only after both sides independently choose a match. Features a LangChain agent with 14 custom tools and bearer-token auth. Won Best Use of DigitalOcean at HackFax x PatriotHacks.</p>
                         <div class="tech-stack">
@@ -194,7 +237,7 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="ai">
                     <div class="project-image"></div>
                     <div class="project-content">
                         <h3 class="project-title">Sentinel - AI Document Intelligence</h3>
@@ -208,7 +251,7 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="ai">
                     <div class="project-image"></div>
                     <div class="project-content">
                         <h3 class="project-title">AURORA - Predictive Incident Intelligence</h3>
@@ -223,9 +266,10 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="research">
                     <div class="project-image"></div>
                     <div class="project-content">
+                        <div class="award-badge">📄 IEEE Published</div>
                         <h3 class="project-title">IEEE Indicon - improving detection of Indian traffic signs in low-light conditions using YOLOv9 and GANs</h3>
                         <p class="project-description">This project enhances the accuracy of traffic sign and signal detection in low-light environments by integrating YOLOv9 with Generative Adversarial Networks, tailored for Indian road conditions.</p>
                         <div class="tech-stack">
@@ -241,7 +285,7 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="research">
                     <div class="project-image"></div>
                     <div class="project-content">
                         <h3 class="project-title">ICBAI - Hierarchical transfer learning for demand forecasting using a CNN encoder-decoder</h3>
@@ -257,7 +301,7 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="ai">
                     <div class="project-image"></div>
                     <div class="project-content">
                         <h3 class="project-title">AI-Powered Flight Loyalty Agent</h3>
@@ -274,7 +318,7 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="ai">
                     <div class="project-image"></div>
                     <div class="project-content">
                         <h3 class="project-title">StaffCheck - The AI Principal Engineer</h3>
@@ -292,9 +336,10 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="hackathon ai">
                     <div class="project-image"></div>
                     <div class="project-content">
+                        <div class="award-badge">🎯 Cursor DC Finalist</div>
                         <h3 class="project-title">Prism - AI-Driven PR Previews (Cursor DC Hackathon Finalist)</h3>
                         <p class="project-description">A GitHub App that spins up Daytona sandboxes for pull requests and uses the OpenCode SDK to edit the UI in the browser, so reviewers preview and change a PR instantly.</p>
                         <div class="tech-stack">
@@ -310,7 +355,7 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="ai">
                     <div class="project-image"></div>
                     <div class="project-content">
                         <h3 class="project-title">NBA Marketing AI Dashboard</h3>
@@ -329,7 +374,7 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="ai">
                     <div class="project-image"></div>
                     <div class="project-content">
                         <h3 class="project-title">VT-SaiBER - Agentic AI Cybersecurity Platform</h3>
@@ -347,7 +392,7 @@
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="ai">
                     <div class="project-image"></div>
                     <div class="project-content">
                         <h3 class="project-title">SnowFlow AI - Financial Document Processing</h3>
@@ -372,7 +417,7 @@
     <!-- Skills Section -->
     <section id="skills" class="skills">
         <div class="container">
-            <h2 class="section-title fade-in">Skills & Expertise</h2>
+            <h2 class="section-title fade-in">Skills &amp; Expertise</h2>
             <div class="skills-categories fade-in">
                 <div class="skill-category">
                     <h3>Frontend Development</h3>
@@ -398,7 +443,7 @@
                 </div>
 
                 <div class="skill-category">
-                    <h3>AI & Machine Learning</h3>
+                    <h3>AI &amp; Machine Learning</h3>
                     <div class="skill-list">
                         <span class="skill-item">Machine Learning</span>
                         <span class="skill-item">TensorFlow</span>
@@ -417,7 +462,7 @@
                 </div>
 
                 <div class="skill-category">
-                    <h3>Cloud & DevOps</h3>
+                    <h3>Cloud &amp; DevOps</h3>
                     <div class="skill-list">
                         <span class="skill-item">Amazon Web Services</span>
                         <span class="skill-item">Google Cloud Platform</span>
@@ -439,7 +484,7 @@
                 </div>
 
                 <div class="skill-category">
-                    <h3>Tools & APIs</h3>
+                    <h3>Tools &amp; APIs</h3>
                     <div class="skill-list">
                         <span class="skill-item">GitHub API</span>
                         <span class="skill-item">ESLint</span>
@@ -469,6 +514,10 @@
             <div class="contact-content fade-in">
                 <div class="contact-info">
                     <h3>Let's Work Together</h3>
+                    <div class="availability-badge">
+                      <span class="availability-dot" aria-hidden="true"></span>
+                      <span>Available for full-time roles — June 2027</span>
+                    </div>
                     <p>I'm always interested in new opportunities and exciting projects. I'm also actively looking for full-time AI and Software Engineering roles in Agentic AI, GenAI, or Applied ML starting June 2027. Want to discuss? I'd love to hear from you!</p>
                     
                     <div class="contact-links">
@@ -499,11 +548,10 @@
                 <a href="https://x.com/su66399" class="social-link" target="_blank" aria-label="Twitter">𝕏</a>
                 <a href="mailto:sudip.manchare@gmail.com" class="social-link" aria-label="Email">@</a>
             </div>
-            <p>&copy; 2025 Sudip Manchare. All rights reserved.</p>
+            <p>&copy; 2026 Sudip Manchare. All rights reserved.</p>
         </div>
     </footer>
 
-    <script src="script.js">
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
