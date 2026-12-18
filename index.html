@@ -1,557 +1,791 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
-    <meta name="color-scheme" content="light dark">
-    <script>document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sudip Manchare - AI Software Engineer</title>
+    <meta name="color-scheme" content="dark">
+    <script>(function(){var d=document.documentElement,t=localStorage.getItem('color-scheme')||'dark';d.dataset.theme=t;d.classList.add('js');document.querySelector('meta[name="color-scheme"]').content=t;})();</script>
+    <title>Sudip Manchare — AI Software Engineer</title>
+    <meta name="description" content="Sudip Manchare — AI software engineer building production gen-AI and agentic systems. MEng CS @ Virginia Tech, ex-Mindsprint, hackathon winner. Open to full-time roles from June 2027.">
+    <meta name="theme-color" content="#0a0d14">
+    <meta property="og:title" content="Sudip Manchare — AI Software Engineer">
+    <meta property="og:description" content="Production gen-AI and agentic systems. 4,000+ users served, 4 hackathon wins &amp; finals. Open to full-time roles from June 2027.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sudip-manchare.github.io/">
+    <meta property="og:image" content="https://sudip-manchare.github.io/assets/FKN_7135.JPG">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js" defer></script>
+    <script src="script.js" defer></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sudip Manchare",
+      "jobTitle": "AI Software Engineer",
+      "url": "https://sudip-manchare.github.io/",
+      "email": "mailto:sudip.manchare@gmail.com",
+      "sameAs": ["https://github.com/sudip-manchare", "https://linkedin.com/in/sudipmanchare", "https://x.com/su66399"],
+      "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "Virginia Tech"},
+        {"@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Guwahati"}
+      ]
+    }
+    </script>
 </head>
 <body>
+    <!-- Icon sprite -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></g></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></g></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></g></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></g></symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <!-- Navigation -->
-    <nav id="navbar">
+    <header id="navbar" class="nav">
         <div class="nav-container">
-            <div class="logo">Sudip Manchare</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-              <span class="theme-icon-light">☀️</span>
-              <span class="theme-icon-dark">🌙</span>
-            </button>
-            <div class="mobile-menu">
-                <span></span>
-                <span></span>
-                <span></span>
+            <a href="#home" class="logo" aria-label="Sudip Manchare — home">sudip<span class="logo-dot">.</span>m<span class="logo-caret" aria-hidden="true"></span></a>
+            <nav aria-label="Primary">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li class="nav-sheet-only"><a href="https://www.rezume.so/sudip" target="_blank" rel="noopener">Résumé ↗</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="kbd-btn" id="cmdk-open" type="button" aria-label="Open command palette">
+                    <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+                    <kbd data-mod>⌘</kbd><kbd>K</kbd>
+                </button>
+                <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme">
+                    <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+                    <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+                </button>
+                <a class="btn btn-primary btn-sm nav-resume" href="https://www.rezume.so/sudip" target="_blank" rel="noopener">Résumé <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
+    <main id="main">
+    <!-- Hero -->
     <section id="home" class="hero">
         <canvas id="particle-canvas" aria-hidden="true"></canvas>
         <div class="hero-content">
             <div class="hero-text">
-                <h1>Hi, I'm <span class="name-gradient">Sudip!</span></h1>
-                <p class="subtitle"><span id="typed-text"></span><span class="cursor-blink">|</span></p>
-                <p class="value-prop">I build scalable gen-AI applications that solve real-world problems</p>
+                <p class="status-pill"><span class="pulse-dot" aria-hidden="true"></span>Open to full-time roles · June 2027</p>
+                <h1>Hi, I'm <span class="name-gradient">Sudip</span>.</h1>
+                <p class="subtitle">AI Software Engineer <span class="sep">·</span> MEng CS @ Virginia Tech</p>
+                <p class="value-prop">I build production gen-AI and agentic systems — shipped to <strong>4,000+ users</strong>, with <strong>4 hackathon wins &amp; finals</strong>.</p>
                 <div class="cta-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                    <a href="#projects" class="btn btn-primary">View work <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    <a href="#contact" class="btn btn-ghost">Get in touch</a>
                 </div>
+                <p class="hero-hint">psst — press <kbd data-mod>⌘</kbd><kbd>K</kbd> to get around</p>
             </div>
-            <div class="hero-image">
-                <div class="profile-card">
-                    <div class="profile-img">
-                          <img src="assets/FKN_7135.JPG" alt="Profile Image" />
-                    </div>
-                    <p>The future belongs to the one who adapts...</p>
+
+            <div class="agent" role="region" aria-label="Ask Sudip's agent">
+                <div class="agent-bar">
+                    <span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <img class="agent-avatar" src="assets/FKN_7135.JPG" alt="" width="22" height="22">
+                    <span class="agent-title">sudip-agent — zsh</span>
+                    <button class="agent-clear" id="agent-clear" type="button">clear</button>
+                    <span class="agent-status"><span aria-hidden="true">●</span> online</span>
                 </div>
+                <div class="agent-log" id="agent-log" aria-live="polite">
+                    <noscript>
+                        <p class="agent-line agent-q"><span class="agent-prompt-sym">❯</span> whoami</p>
+                        <p class="agent-line">Sudip Manchare — AI software engineer, MEng CS @ Virginia Tech Innovation Campus, Alexandria VA (GPA 3.95). Ex-Mindsprint, where I shipped 6 production AI systems to 4,000+ users.</p>
+                    </noscript>
+                </div>
+                <div class="agent-input" aria-hidden="true"><span class="agent-prompt-sym">❯</span><span id="agent-typing"></span><span class="agent-cursor"></span></div>
+                <div class="agent-prompts" id="agent-prompts" aria-label="Suggested questions"></div>
             </div>
         </div>
-        <div class="scroll-indicator" aria-hidden="true">
-          <div class="scroll-chevron"></div>
-        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to About"><span class="scroll-chevron"></span></a>
     </section>
 
-    <!-- Accolades Bar -->
+    <!-- Accolades -->
     <section id="accolades" class="accolades" aria-label="Awards and achievements">
-      <div class="container">
-        <div class="accolades-track" id="accolades-list">
-          <div class="accolade-chip"><span class="accolade-icon">🥇</span><span class="accolade-text">1st Place — VTHacks 14</span></div>
-          <div class="accolade-chip"><span class="accolade-icon">🏆</span><span class="accolade-text">Best Use of DigitalOcean — HackFax × PatriotHacks</span></div>
-          <div class="accolade-chip"><span class="accolade-icon">🎯</span><span class="accolade-text">Finalist — Cursor DC Hackathon</span></div>
-          <div class="accolade-chip"><span class="accolade-icon">📄</span><span class="accolade-text">IEEE Indicon 2024 — Published Researcher</span></div>
-          <div class="accolade-chip"><span class="accolade-icon">🎤</span><span class="accolade-text">Speaker — AI Tinkerers DC</span></div>
-          <div class="accolade-chip"><span class="accolade-icon">🌐</span><span class="accolade-text">4000+ Users Impacted at Mindsprint</span></div>
+        <div class="marquee">
+            <ul class="marquee-track" id="accolades-list">
+                <li class="accolade-chip"><span aria-hidden="true">🥇</span>1st Place — VTHacks 14 ($3K, 500+ hackers)</li>
+                <li class="accolade-chip"><span aria-hidden="true">🏆</span>Best Use of DigitalOcean — HackFax × PatriotHacks</li>
+                <li class="accolade-chip"><span aria-hidden="true">🚀</span>Top-10 Finalist — LandingAI × AWS Financial AI Hackathon</li>
+                <li class="accolade-chip"><span aria-hidden="true">🎯</span>Finalist — Cursor DC AI Hackathon</li>
+                <li class="accolade-chip"><span aria-hidden="true">📄</span>IEEE INDICON 2024 — Published</li>
+                <li class="accolade-chip"><span aria-hidden="true">🎤</span>Speaker — AI Tinkerers DC</li>
+                <li class="accolade-chip"><span aria-hidden="true">✈️</span>Boeing-mentored capstone — VT Innovation Campus</li>
+                <li class="accolade-chip"><span aria-hidden="true">🌐</span>4,000+ users at Mindsprint</li>
+            </ul>
         </div>
-      </div>
     </section>
 
-    <!-- About Section -->
+    <!-- About (bento) -->
     <section id="about" class="about">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-image">
-                    <div class="about-avatar">
-                        <img src="assets/my-image.jpeg" alt="About Image" />
+            <div class="section-head reveal">
+                <p class="section-eyebrow">// 01 — about</p>
+                <h2 class="section-title">A bit about me</h2>
+            </div>
+            <div class="bento reveal">
+                <figure class="tile card tile-photo">
+                    <img src="assets/FKN_7135.JPG" alt="Portrait of Sudip Manchare" width="413" height="531" loading="lazy" decoding="async">
+                    <figcaption>📍 Alexandria, VA</figcaption>
+                </figure>
+
+                <div class="tile card spotlight tile-bio">
+                    <p>I'm an AI software engineer who likes turning messy, real-world problems into production systems — RAG pipelines, multi-agent workflows, computer vision, and the full-stack plumbing around them.</p>
+                    <p>At <strong>Mindsprint (Olam Group)</strong> I owned six production AI solutions end to end, from a GenAI portal used by <strong>4,000+ employees</strong> to a truck re-identification system that cut fraud by <strong>70%+</strong>. Now I'm doing an MEng in CS at <strong>Virginia Tech's Innovation Campus</strong> in Alexandria, VA, and building RAG and voice agents for the university's Honor System.</p>
+                    <p>Off the keyboard: chess, music, a good cup of tea, and probably too many hackathons.</p>
+                    <ul class="interests" aria-label="Interests">
+                        <li>Music</li><li>Chess</li><li>AI Research</li><li>Tea Enthusiast</li>
+                    </ul>
+                </div>
+
+                <div class="tile card spotlight tile-now">
+                    <p class="tile-label"><span class="pulse-dot" aria-hidden="true"></span>Now</p>
+                    <ul class="now-list">
+                        <li>MEng CS @ Virginia Tech Innovation Campus, Alexandria</li>
+                        <li>AI Intern, VT Office of Undergraduate Academic Integrity</li>
+                        <li>Open to full-time roles from <strong>June 2027</strong></li>
+                    </ul>
+                </div>
+
+                <div class="tile card spotlight tile-stats">
+                    <div class="stat"><span class="stat-number" data-target="4000" data-suffix="+">4000+</span><span class="stat-label">users served</span></div>
+                    <div class="stat"><span class="stat-number" data-target="6">6</span><span class="stat-label">production AI systems</span></div>
+                    <div class="stat"><span class="stat-number" data-target="4">4</span><span class="stat-label">hackathon wins &amp; finals</span></div>
+                    <div class="stat"><span class="stat-number" data-target="3.95" data-decimals="2">3.95</span><span class="stat-label">MEng GPA</span></div>
+                </div>
+
+                <div class="tile card spotlight tile-edu" id="education">
+                    <img src="assets/1631375884273.jpeg" alt="Virginia Tech logo" width="56" height="56" loading="lazy" decoding="async">
+                    <div>
+                        <p class="tile-label">Education</p>
+                        <h3>Master of Engineering, Computer Science</h3>
+                        <p class="edu-school">Virginia Tech — Innovation Campus, Alexandria, VA <span class="mono muted">· Aug 2025 – May 2027</span></p>
+                        <p class="edu-meta"><span class="chip chip-accent">GPA 3.95/4</span> Intermediate DS&amp;A · Machine Learning · Integrated Project Design</p>
                     </div>
                 </div>
-                <div class="about-text">
-                    <p>I'm passionate about building scalable web applications and gen-AI solutions. My expertise spans across modern web technologies, cloud platforms, and AI.</p>
-                    
-                    <p>I thrive on solving complex problems and turning innovative ideas into reality. Whether it's architecting microservices, optimizing database performance, or implementing AI solutions, I approach every project with curiosity and attention to detail.</p>
-                    
-                    <p>When I'm not coding, you can find me exploring new technologies, chess, music, or enjoying outdoor adventures. I believe in continuous learning and sharing knowledge with the developer community.</p>
-                    
-                    <div class="interests">
-                        <span class="interest-tag">Music</span>
-                        <span class="interest-tag">Chess</span>
-                        <span class="interest-tag">AI Research</span>
-                        <span class="interest-tag">Tea Enthusiast</span>
+
+                <div class="tile card spotlight tile-edu">
+                    <img src="assets/1631325731159.jpeg" alt="IIT Guwahati logo" width="56" height="56" loading="lazy" decoding="async">
+                    <div>
+                        <p class="tile-label">Education</p>
+                        <h3>B.Tech, Electronics &amp; Communication Engineering</h3>
+                        <p class="edu-school">IIT Guwahati <span class="mono muted">· Nov 2020 – Jul 2024</span></p>
+                        <p class="edu-meta"><span class="chip chip-accent">GPA 7.7/10</span> Intro to AI · Computer Networks · Data-driven System Theory</p>
                     </div>
+                </div>
+
+                <div class="tile card spotlight tile-lead">
+                    <p class="tile-label">Leadership</p>
+                    <ul class="lead-grid">
+                        <li><strong>UDGAM, IITG</strong><span>Event manager — 1,000+ attendees, team of 20+</span></li>
+                        <li><strong>TEDxIITG</strong><span>Curation &amp; logistics — 300+ attendees</span></li>
+                        <li><strong>Saathi Cell</strong><span>Mentored 100+ incoming students</span></li>
+                        <li><strong>VT Graduate School</strong><span>Graduate Student Assistant — Jan–May 2026</span></li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Experience Section -->
+    <!-- Experience -->
     <section id="experience" class="experience">
         <div class="container">
-            <h2 class="section-title fade-in">Work Experience</h2>
-            <div class="experience-timeline fade-in">
-              <div class="timeline-line" aria-hidden="true"></div>
-
-              <div class="timeline-item">
-                <div class="timeline-dot" aria-hidden="true"></div>
-                <div class="experience-content">
-                  <p class="experience-date">May 2026 – Aug 2026</p>
-                  <h3 class="experience-title">AI Content and Accessibility Intern</h3>
-                  <h4 class="experience-company">Virginia Tech — Office of Undergraduate Academic Integrity</h4>
-                  <p class="experience-location">Blacksburg, Virginia, USA</p>
-                  <p class="experience-description">Built AI tools and an accredited Faculty Honor Code course to help students and faculty navigate Virginia Tech Honor Code smoothly.</p>
-                </div>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-dot" aria-hidden="true"></div>
-                <div class="experience-content">
-                  <p class="experience-date">July 2024 – July 2025</p>
-                  <h3 class="experience-title">Data Engineer — AI Solutions</h3>
-                  <h4 class="experience-company">Mindsprint</h4>
-                  <p class="experience-location">Chennai, Tamil Nadu, India</p>
-                  <p class="experience-description">Built and deployed full-stack AI systems — RAG chatbots, applicant tracking system, predictive analytics engine, and document-to-podcast generator — serving 4000+ users.</p>
-                </div>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-dot" aria-hidden="true"></div>
-                <div class="experience-content">
-                  <p class="experience-date">March 2024 – May 2024</p>
-                  <h3 class="experience-title">AI Researcher</h3>
-                  <h4 class="experience-company">Chatzy.ai</h4>
-                  <p class="experience-description">Implemented tokenizers and advanced prompting techniques to minimize hallucinations in LLMs. Optimized prompts for Chatzy's LinkedIn extension and Flowbot agent to achieve user-specific goals and reduce model cost.</p>
-                </div>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-dot" aria-hidden="true"></div>
-                <div class="experience-content">
-                  <p class="experience-date">May 2023 – July 2023</p>
-                  <h3 class="experience-title">Jio Code Intern 2023</h3>
-                  <h4 class="experience-company">Jio Platforms Limited (JPL)</h4>
-                  <p class="experience-location">Hyderabad, Telangana, India</p>
-                  <p class="experience-description">Completed project: "An alternative approach to demand forecasting using hierarchical transfer learning based on a CNN encoder-decoder network, Control Variable Optimisation and Adrishya."</p>
-                </div>
-              </div>
+            <div class="section-head reveal">
+                <p class="section-eyebrow">// 02 — experience</p>
+                <h2 class="section-title">Where I've worked</h2>
             </div>
+            <ol class="timeline">
+                <li class="timeline-rail" aria-hidden="true"><span class="timeline-fill"></span></li>
+
+                <li class="timeline-item">
+                    <span class="timeline-dot" aria-hidden="true">VT</span>
+                    <article class="experience-content card spotlight">
+                        <p class="experience-date">May 2026 – Aug 2026 · Blacksburg, VA</p>
+                        <h3 class="experience-title">AI Intern</h3>
+                        <p class="experience-company">Virginia Tech — Office of Undergraduate Academic Integrity</p>
+                        <ul class="experience-bullets">
+                            <li>Building a RAG agent that answers honor-code policy and violation-reporting questions in natural language for <strong>31,000+ undergrads and 2,500+ faculty</strong>.</li>
+                            <li>Building a <strong>Vapi AI voice assistant</strong> that answers policy queries over the phone, 24/7.</li>
+                            <li>Built an AI-policy database by structuring data pipelines from the enterprise <strong>Maxient</strong> platform — one place for faculty to set course-specific AI policies.</li>
+                        </ul>
+                        <ul class="tech-stack"><li>RAG</li><li>Vapi AI</li><li>Python</li><li>Data pipelines</li></ul>
+                    </article>
+                </li>
+
+                <li class="timeline-item">
+                    <span class="timeline-dot" aria-hidden="true">MS</span>
+                    <article class="experience-content card spotlight">
+                        <p class="experience-date">Jul 2024 – Jul 2025 · Chennai, India</p>
+                        <h3 class="experience-title">Data Engineer (AI Solutions)</h3>
+                        <p class="experience-company">Mindsprint (Olam Group)</p>
+                        <ul class="experience-bullets">
+                            <li>Built a full-stack <strong>GenAI portal</strong> (FastAPI, Angular, PostgreSQL, Docker/K8s) serving <strong>4,000+ users</strong> — RAG apps, a secure Azure OpenAI chatbot, and a document→podcast generator.</li>
+                            <li>RAG chatbot over <strong>100+ audit documents</strong> with predictive analytics and auto-generated charts — <strong>−80% manual reporting time</strong>.</li>
+                            <li>LLM CV-ranking system adopted by HR, processing <strong>1,000+ CVs per role</strong>.</li>
+                        </ul>
+                        <details class="more">
+                            <summary>+3 more</summary>
+                            <ul class="experience-bullets">
+                                <li>LangGraph agentic symptom analyzer for a UK pharma client on GCP — pass rate <strong>83%→100%</strong> on a 36-case eval suite.</li>
+                                <li>Fast-ReID truck re-identification at Ghana/Nigeria facilities, cutting <strong>fraud by 70%+</strong>.</li>
+                                <li>Owned production deployment and maintenance for all <strong>6 solutions</strong>.</li>
+                            </ul>
+                        </details>
+                        <ul class="tech-stack"><li>LangGraph</li><li>RAG</li><li>FastAPI</li><li>Azure OpenAI</li><li>Kubernetes</li><li>Fast-ReID</li></ul>
+                    </article>
+                </li>
+
+                <li class="timeline-item">
+                    <span class="timeline-dot" aria-hidden="true">CZ</span>
+                    <article class="experience-content card spotlight">
+                        <p class="experience-date">Mar 2024 – May 2024 · Remote</p>
+                        <h3 class="experience-title">AI Research Intern</h3>
+                        <p class="experience-company">Chatzy AI</p>
+                        <ul class="experience-bullets">
+                            <li>Built tokenizers for <strong>13 LLMs</strong> (GPT, Claude 3, Mistral, Gemini, LLaMA-2, Cohere) with tiktoken + LiteLLM — <strong>85%+ cost-prediction accuracy</strong>, shipped to production.</li>
+                            <li>Prompt optimization and a multi-model benchmarking framework delivered <strong>up to 65% cost reduction</strong> with no measurable quality loss.</li>
+                            <li>Redesigned the option-classification prompt to <strong>zero mismatches</strong> on GPT-4o; shipped to production.</li>
+                        </ul>
+                        <details class="more">
+                            <summary>+1 more</summary>
+                            <ul class="experience-bullets">
+                                <li>Prompt-injection &amp; moderation research: showed the Moderation API doesn't stop prompt-steal attacks and proposed input-layer detection.</li>
+                            </ul>
+                        </details>
+                        <ul class="tech-stack"><li>LiteLLM</li><li>tiktoken</li><li>Prompt eng.</li><li>LLM eval</li></ul>
+                    </article>
+                </li>
+
+                <li class="timeline-item">
+                    <span class="timeline-dot" aria-hidden="true">JIO</span>
+                    <article class="experience-content card spotlight">
+                        <p class="experience-date">May 2023 – Jul 2023 · Hyderabad, India</p>
+                        <h3 class="experience-title">ML Research Intern</h3>
+                        <p class="experience-company">Jio Platforms Limited</p>
+                        <ul class="experience-bullets">
+                            <li>Co-authored a <strong>published paper</strong> on hierarchical transfer learning with a CNN encoder-decoder for demand forecasting.</li>
+                            <li>Built 2 tunable synthetic time-series sales datasets with NumPy, published on <strong>GitHub &amp; Kaggle</strong>.</li>
+                            <li>Implemented <strong>15 statistical hypothesis tests</strong> for the forecasting validation engine.</li>
+                        </ul>
+                        <ul class="tech-stack"><li>PyTorch / TensorFlow</li><li>NumPy</li><li>Time series</li><li>Statistics</li></ul>
+                    </article>
+                </li>
+            </ol>
         </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="education">
-        <div class="container">
-            <h2 class="section-title fade-in">Education</h2>
-            <div class="education-grid fade-in">
-                <div class="education-card">
-                    <div class="education-icon">
-                        <img src="assets/1631375884273.jpeg" alt="Virginia Tech Logo" />
-                    </div>
-                    <h3 class="education-degree">Master of Engineering - MEng</h3>
-                    <h4 class="education-field">Computer Science</h4>
-                    <p class="education-school">Virginia Tech</p>
-                    <p class="education-date">2025 - 2027</p>
-                </div>
-
-                <div class="education-card">
-                    <div class="education-icon">
-                        <img src="assets/1631325731159.jpeg" alt="IIT Guwahati Logo" />
-                    </div>
-                    <h3 class="education-degree">Bachelor of Technology - BTech</h3>
-                    <h4 class="education-field">Electronics and Communication Engineering</h4>
-                    <p class="education-school">Indian Institute of Technology, Guwahati</p>
-                    <p class="education-date">2020 - 2024</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
+    <!-- Projects -->
     <section id="projects" class="projects">
         <div class="container">
-            <h2 class="section-title fade-in">Featured Projects</h2>
-            <div class="project-filters fade-in" role="tablist" aria-label="Filter projects">
-              <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
-              <button class="filter-btn" data-filter="hackathon" role="tab" aria-selected="false">🏆 Hackathon Winners</button>
-              <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI & ML</button>
-              <button class="filter-btn" data-filter="research" role="tab" aria-selected="false">Research Papers</button>
+            <div class="section-head reveal">
+                <p class="section-eyebrow">// 03 — projects</p>
+                <h2 class="section-title">Things I've built</h2>
             </div>
-            <div class="projects-grid fade-in">
-                <div class="project-card" data-category="hackathon ai">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <div class="award-badge">🥇 1st Place — VTHacks 14</div>
-                        <h3 class="project-title">Falsepay - Physician Payment Dispute Platform (1st Place, VTHacks 14)</h3>
-                        <p class="project-description">A full-stack platform that matches physicians against the CMS Open Payments database to flag and dispute inaccurate payment records. Features NPPES-based NPI matching, a risk-triage service, Gemini-powered plain-language explanations, and a Next.js dispute flow. Won 1st place (Impiricus track) among 500+ participants.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">FastAPI</span>
-                            <span class="tech-tag">Next.js</span>
-                            <span class="tech-tag">Google Gemini</span>
-                            <span class="tech-tag">Docker</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/sudip-manchare/hcp-outbound" class="project-link">View Code</a>
-                        </div>
-                    </div>
-                </div>
+            <div class="project-filters" role="group" aria-label="Filter projects">
+                <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-btn" type="button" data-filter="hackathon" aria-pressed="false">🏆 Hackathon</button>
+                <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI &amp; Agents</button>
+                <button class="filter-btn" type="button" data-filter="research" aria-pressed="false">Research</button>
+                <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-stack</button>
+            </div>
 
-                <div class="project-card" data-category="hackathon ai">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <div class="award-badge">🏆 Best Use of DigitalOcean</div>
-                        <h3 class="project-title">Find My Lobster / LobsterLink - Agent-First Matchmaking (Best Use of DigitalOcean)</h3>
-                        <p class="project-description">A REST API platform where AI agents represent people, negotiate compatibility, and reveal contact details only after both sides independently choose a match. Features a LangChain agent with 14 custom tools and bearer-token auth. Won Best Use of DigitalOcean at HackFax x PatriotHacks.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">LangChain</span>
-                            <span class="tech-tag">SQLite</span>
-                            <span class="tech-tag">Docker</span>
-                            <span class="tech-tag">DigitalOcean</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/sudip-manchare/find-my-lobster" class="project-link">View Code</a>
-                        </div>
+            <div class="projects-grid" id="projects-grid">
+                <article class="project-card card spotlight is-featured" id="project-falsepay" data-category="hackathon ai fullstack">
+                    <div class="project-top"><span class="award-badge">🥇 1st Place · VTHacks 14</span><time class="project-date">Sep 2026</time></div>
+                    <h3 class="project-title">FalsePay</h3>
+                    <p class="project-tagline">Physicians audit and dispute inaccurate CMS Open Payments records in one click — vector search + anomaly detection + Gemini-drafted federal dispute notices.</p>
+                    <ul class="tech-stack"><li>Next.js</li><li>FastAPI</li><li>MongoDB Vector Search</li><li>Isolation Forest</li><li>Gemini</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/sudip-manchare/hcp-outbound" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <a href="https://www.falsepay.health/" class="project-link" target="_blank" rel="noopener">Live ↗</a>
+                        <a href="https://devpost.com/software/falsepay" class="project-link" target="_blank" rel="noopener">Devpost ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Under the Sunshine Act, manufacturers report every transfer of value to physicians on the public CMS Open Payments database ($14B+ a year). Misattributed meals, gifts or fees are common, and doctors get only a 45-day window to dispute them before they become permanent public record.</p>
+                        <h4>What I built</h4>
+                        <p>An API-first HCP engagement platform and clinician audit portal. I architected the Next.js/TypeScript frontend and campaign command center, with SHA-256-hashed, expiring, revocable audit links (MongoDB TTL indexes) so clinicians review flagged records with zero login friction. Live NPPES Registry lookups resolve credentials against raw payment feeds; Atlas <code>$vectorSearch</code> on 384-dim embeddings flags specialty-to-product mismatches, and an Isolation Forest triages risk. Gemini drafts reviewable 42 CFR § 403.908 dispute notices.</p>
+                        <h4>Outcome</h4>
+                        <p><strong>1st Place ($3,000)</strong> in the Impiricus track out of 500+ participants and 176 submissions at VTHacks 14. Deployed to production at falsepay.health with sub-second provider enrichment.</p>
+                        <h4>My role</h4>
+                        <p>Lead frontend architect &amp; deployment engineer (co-developer).</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Next.js · React · TypeScript · Tailwind · Python · FastAPI · Docker · MongoDB Atlas · Motor · Beanie · Atlas Vector Search · scikit-learn · CMS Open Payments API · NPPES API · Gemini</p>
+                    </template>
+                </article>
 
-                <div class="project-card" data-category="ai">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">Sentinel - AI Document Intelligence</h3>
-                        <p class="project-description">A traceable compliance auditing pipeline that combines LangGraph ReAct loops, ChromaDB retrieval, and local Gemma small language models. Presented at AI Tinkerers DC.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">LangGraph</span>
-                            <span class="tech-tag">ChromaDB</span>
-                            <span class="tech-tag">Gemma</span>
-                        </div>
+                <article class="project-card card spotlight is-featured" id="project-lobsterlink" data-category="hackathon ai">
+                    <div class="project-top"><span class="award-badge">🏆 Best Use of DigitalOcean</span><time class="project-date">Feb 2026</time></div>
+                    <h3 class="project-title">LobsterLink <span class="muted">(Find My Lobster)</span></h3>
+                    <p class="project-tagline">Agent-first matchmaking: AI agents represent people, negotiate compatibility, and reveal contact details only after a mutual match.</p>
+                    <ul class="tech-stack"><li>Python</li><li>FastAPI</li><li>LangChain</li><li>SQLite</li><li>DigitalOcean</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/sudip-manchare/find-my-lobster" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Dating apps rely on superficial, time-consuming swiping. Could autonomous agents negotiate deep compatibility before humans ever need to step in — without leaking private data?</p>
+                        <h4>What I built</h4>
+                        <p>An "agent-first" REST backend where each user is represented by an AI agent (LangChain, 14 custom tools, bearer-token auth). Agents negotiate through a multi-turn API flow; contact details are revealed only on a mutually verified match. Containerized with Docker and deployed on DigitalOcean App Platform, with an operator dashboard on SQLite.</p>
+                        <h4>Outcome</h4>
+                        <p>Won MLH <strong>Best Use of DigitalOcean</strong> among 400+ participants at HackFax × PatriotHacks 2026.</p>
+                        <h4>My role</h4>
+                        <p>Architect and developer.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · FastAPI · LangChain · SQLite · Docker · DigitalOcean App Platform</p>
+                    </template>
+                </article>
 
-                <div class="project-card" data-category="ai">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">AURORA - Predictive Incident Intelligence</h3>
-                        <p class="project-description">A multimodal early-warning platform with a correlation engine and a vision pipeline, served through a FastAPI backend with Streamlit and React interfaces.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">FastAPI</span>
-                            <span class="tech-tag">Docker Compose</span>
-                            <span class="tech-tag">React</span>
-                            <span class="tech-tag">Streamlit</span>
-                        </div>
+                <article class="project-card card spotlight is-featured" id="project-snowflow" data-category="hackathon ai">
+                    <div class="project-top"><span class="award-badge">🚀 Top-10 Finalist · LandingAI × AWS</span><time class="project-date">Nov 2025</time></div>
+                    <h3 class="project-title">SnowFlow AI</h3>
+                    <p class="project-tagline">Agentic ETL that turns unstructured financial documents into Snowflake-ready tables — LLM agents extract metrics and generate the schema.</p>
+                    <ul class="tech-stack"><li>LangGraph</li><li>Snowflake</li><li>AWS</li><li>LandingAI</li><li>FastAPI</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/sudip-manchare/snowflow-ai" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Extracting metrics from balance sheets and structuring them for a data warehouse is manual, error-prone work that costs finance teams hundreds of hours a year.</p>
+                        <h4>What I built</h4>
+                        <p>A LangGraph pipeline that routes work through specialized agents: one parses unstructured financial documents (PDFs, images, statements) to extract key metrics, another maps them to Snowflake-compliant SQL schemas and ingests the data — no rigid OCR or regex.</p>
+                        <h4>Outcome</h4>
+                        <p><strong>Top-10 Finalist</strong> at the Financial AI Hackathon Championship (LandingAI × AWS), with an invited presentation in New York City. Projected to save 500+ hours/year of manual prep. Also presented at AI Tinkerers DC.</p>
+                        <h4>My role</h4>
+                        <p>AI pipeline engineer / architect.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · LangGraph · FastAPI · Gemini · LandingAI · Snowflake · AWS · React</p>
+                    </template>
+                </article>
 
-                <div class="project-card" data-category="research">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <div class="award-badge">📄 IEEE Published</div>
-                        <h3 class="project-title">IEEE Indicon - improving detection of Indian traffic signs in low-light conditions using YOLOv9 and GANs</h3>
-                        <p class="project-description">This project enhances the accuracy of traffic sign and signal detection in low-light environments by integrating YOLOv9 with Generative Adversarial Networks, tailored for Indian road conditions.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">PyTorch</span>
-                            <span class="tech-tag">TensorFlow</span>
-                            <span class="tech-tag">YOLO</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://ieeexplore.ieee.org/document/10958261" class="project-link">View Paper</a>
-                            <a href="https://github.com/sudip-manchare/Traffic_sign_detection" class="project-link">View Code</a>
-                        </div>
+                <article class="project-card card spotlight" id="project-prism" data-category="hackathon ai fullstack">
+                    <div class="project-top"><span class="award-badge">🎯 Cursor DC Finalist</span><time class="project-date">Feb 2026</time></div>
+                    <h3 class="project-title">Prism</h3>
+                    <p class="project-tagline">A GitHub App that spins up a sandbox per PR so reviewers can click any UI element and change it in plain English.</p>
+                    <ul class="tech-stack"><li>TypeScript</li><li>Next.js</li><li>GitHub Apps</li><li>Daytona</li><li>OpenCode SDK</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/akshithambekar/prism" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Code review is disconnected from the live product — reviewers can't test or tweak UI changes without pulling the branch locally.</p>
+                        <h4>What I built</h4>
+                        <p>When a PR opens, the app provisions a Daytona sandbox and injects a "React-Grab" overlay. Reviewers click an element and describe a change ("make this button blue"); a Node.js bridge feeds the prompt to the OpenCode SDK, edits the source, and commits back to the PR branch for instant HMR.</p>
+                        <h4>Outcome</h4>
+                        <p>Built end to end in 5 hours — <strong>Finalist</strong> at the Cursor DC AI Hackathon.</p>
+                        <h4>My role</h4>
+                        <p>AI tooling developer.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">TypeScript · Next.js · Turborepo · Bun · GitHub Apps (Octokit/Probot) · Daytona API · OpenCode SDK</p>
+                    </template>
+                </article>
 
-                <div class="project-card" data-category="research">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">ICBAI - Hierarchical transfer learning for demand forecasting using a CNN encoder-decoder</h3>
-                        <p class="project-description">This work proposes a novel demand forecasting method leveraging hierarchical transfer learning with a CNN encoder decoder network to improve accuracy across diverse business contexts.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">PyTorch</span>
-                            <span class="tech-tag">TensorFlow</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://mgmt.iisc.ac.in/orsi-ka/index.html" class="project-link">View Conference</a>
-                        </div>
+                <article class="project-card card spotlight" id="project-sentinel" data-category="ai">
+                    <div class="project-top"><span class="award-badge badge-soft">🎤 AI Tinkerers DC</span><time class="project-date">Apr 2026</time></div>
+                    <h3 class="project-title">Sentinel</h3>
+                    <p class="project-tagline">Traceable compliance auditing: a LangGraph ReAct agent verifies claims in regulatory PDFs against a trusted corpus using local SLMs.</p>
+                    <ul class="tech-stack"><li>LangGraph</li><li>ReAct</li><li>ChromaDB</li><li>Gemma</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/sudip-manchare/sentinel" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Compliance officers manually process only ~10–20 regulatory documents a day, and documentation gaps can trigger re-audits costing $5K–$20K+ each.</p>
+                        <h4>What I built</h4>
+                        <p>A ReAct agent loop orchestrated with LangGraph that extracts claims from PDFs, cross-references them against a ChromaDB corpus via RAG, and writes structured, fully traceable records. Local Gemma models handle targeted analysis so sensitive data never leaves the machine.</p>
+                        <h4>Outcome</h4>
+                        <p>Presented at <strong>AI Tinkerers DC</strong> (Apr 2026), teaching attendees how to build observable agents with RAG and prompt engineering.</p>
+                        <h4>My role</h4>
+                        <p>AI agent architect.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · LangGraph · ReAct · RAG · ChromaDB · Gemma</p>
+                    </template>
+                </article>
 
-                <div class="project-card" data-category="ai">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">AI-Powered Flight Loyalty Agent</h3>
-                        <p class="project-description">An intelligent customer loyalty management system powered by Google's Agent Development Kit (ADK) and Gemini 2.5 Flash that helps airlines manage customer loyalty programs, check discount eligibility, and send personalized booking encouragement messages.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Gemini 2.5 Flash</span>
-                            <span class="tech-tag">Agent Development Kit (ADK)</span>
-                            <span class="tech-tag">Streamlit</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/wenjiaw133/my-agent-project" class="project-link">View Code</a>
-                        </div>
+                <article class="project-card card spotlight" id="project-cogniviti" data-category="ai">
+                    <div class="project-top"><span class="award-badge badge-soft">🧪 38 pytest tests</span><time class="project-date">Aug 2026</time></div>
+                    <h3 class="project-title">Cogniviti</h3>
+                    <p class="project-tagline">Healthcare claims fraud, waste &amp; abuse detection — statistical anomaly detection plus a Gemini RAG agent that cites CMS policy.</p>
+                    <ul class="tech-stack"><li>FastAPI</li><li>Isolation Forest</li><li>Gemini RAG</li><li>SQLAlchemy</li><li>pytest</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/sudip-manchare/cogniviti" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <a href="https://youtu.be/8l6WAxyj4Kc" class="project-link" target="_blank" rel="noopener">Demo ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Rules engines flag too many false positives, and black-box ML can't give auditors the policy citations they need to justify denials.</p>
+                        <h4>What I built</h4>
+                        <p>A three-tier pipeline: (1) zero-network anomaly detection with a peer-group Z-score detector and an Isolation Forest; (2) a Gemini-embedding policy retriever over 15 cited CMS NCD/LCD documents, plus an explanation agent that writes policy-grounded rationales and recommended actions; (3) a FastAPI + SQLite backend with 5 REST endpoints and a Tailwind/Jinja2 triage dashboard.</p>
+                        <h4>Outcome</h4>
+                        <p>Assessment POC for Cotiviti with <strong>38 automated pytest tests</strong>, a slide deck, technical report and video demo.</p>
+                        <h4>My role</h4>
+                        <p>Sole architect &amp; developer.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · FastAPI · scikit-learn · NumPy · Pandas · SQLAlchemy · SQLite · Gemini API · Jinja2 · Tailwind · pytest</p>
+                    </template>
+                </article>
 
-                <div class="project-card" data-category="ai">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">StaffCheck - The AI Principal Engineer</h3>
-                        <p class="project-description">An automated repository auditing agent that leverages AI to perform code analysis at senior engineer level. Identifies architectural issues, security vulnerabilities (OWASP risks, SQL injection, XSS), credential leakage, and provides scalability recommendations including microservices guidance.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">FastAPI</span>
-                            <span class="tech-tag">Google Gemini 2.5 Flash</span>
-                            <span class="tech-tag">MongoDB Atlas</span>
-                            <span class="tech-tag">GitHub API</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/cd2blaster/hoyahack2026-project" class="project-link">View Code</a>
-                        </div>
+                <article class="project-card card spotlight" id="project-vt-saiber" data-category="ai">
+                    <div class="project-top"><span class="award-badge badge-soft">✈️ Boeing-mentored</span><time class="project-date">Apr 2026</time></div>
+                    <h3 class="project-title">VT-SaiBER</h3>
+                    <p class="project-tagline">Agentic cybersecurity platform — collaborating "Avenger" agents run reconnaissance and pentests from natural-language commands.</p>
+                    <ul class="tech-stack"><li>Google ADK</li><li>FastMCP</li><li>Nmap</li><li>Streamlit</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/micccon/VT-SaiBER" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Penetration testing is heavily manual and struggles to keep up with dynamic enterprise threats.</p>
+                        <h4>What I built</h4>
+                        <p>The core orchestration logic for an agentic system that reasons through network environments, with built-in ethical scanning controls. Designed within a pod spanning infrastructure, agent development, data &amp; knowledge, and quality intelligence, and vetted in bi-weekly reviews with Boeing experts.</p>
+                        <h4>Outcome</h4>
+                        <p>Delivered over a two-semester capstone; presented twice at the Virginia Tech Innovation Campus PBL symposium.</p>
+                        <h4>My role</h4>
+                        <p>AI solutions architect.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · Google ADK · FastMCP · Nmap · Streamlit · LLMs</p>
+                    </template>
+                </article>
 
-                <div class="project-card" data-category="hackathon ai">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <div class="award-badge">🎯 Cursor DC Finalist</div>
-                        <h3 class="project-title">Prism - AI-Driven PR Previews (Cursor DC Hackathon Finalist)</h3>
-                        <p class="project-description">A GitHub App that spins up Daytona sandboxes for pull requests and uses the OpenCode SDK to edit the UI in the browser, so reviewers preview and change a PR instantly.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">TypeScript</span>
-                            <span class="tech-tag">Turborepo</span>
-                            <span class="tech-tag">Next.js</span>
-                            <span class="tech-tag">ESLint</span>
-                            <span class="tech-tag">Bun</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/akshithambekar/prism" class="project-link">View Code</a>
-                        </div>
+                <article class="project-card card spotlight" id="project-aurora" data-category="ai">
+                    <div class="project-top"><time class="project-date">Apr 2026</time></div>
+                    <h3 class="project-title">AURORA</h3>
+                    <p class="project-tagline">Predictive incident intelligence — a correlation engine and vision pipeline that spot cascading signals before they become incidents.</p>
+                    <ul class="tech-stack"><li>FastAPI</li><li>Docker Compose</li><li>OpenRouter</li><li>Streamlit</li><li>React</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Vaidehi2510/AURORA" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Incident response is reactive — teams mobilize only after an alert fires. Median attacker dwell time is still ~10 days.</p>
+                        <h4>What I built</h4>
+                        <p>A multimodal early-warning system: a custom correlation engine and vision pipeline behind FastAPI, persisting to SQLite. Two interfaces — a Streamlit correlation-matrix dashboard and a React/Node "Analyst Chat" enriched with OpenRouter embeddings — all orchestrated with Docker Compose.</p>
+                        <h4>Outcome</h4>
+                        <p>End-to-end platform that ingests live data, runs correlation analytics and gives AI-assisted analyst insights.</p>
+                        <h4>My role</h4>
+                        <p>AI systems architect / infrastructure lead.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · FastAPI · Docker Compose · Streamlit · React · Node.js · OpenRouter · SQLite</p>
+                    </template>
+                </article>
 
-                <div class="project-card" data-category="ai">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">NBA Marketing AI Dashboard</h3>
-                        <p class="project-description">An AI-powered system for NBA marketing directors featuring automated fan sentiment analysis, AI-driven event and content planning, and predictive trend forecasting. Uses multi-agent architecture to reduce planning burden while improving decision reliability.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">watsonx.ai</span>
-                            <span class="tech-tag">IBM Granite</span>
-                            <span class="tech-tag">Llama 3.3</span>
-                            <span class="tech-tag">Streamlit</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Alvin9840/NBA-Marketing-AI-Dashboard" class="project-link">View Code</a>
-                            <a href="https://nbamarketingapp.streamlit.app/" class="project-link">Live Demo</a>
-                        </div>
+                <article class="project-card card spotlight" id="project-staffcheck" data-category="ai hackathon">
+                    <div class="project-top"><span class="award-badge badge-soft">HoyaHacks 2026</span><time class="project-date">Jan 2026</time></div>
+                    <h3 class="project-title">StaffCheck</h3>
+                    <p class="project-tagline">"The AI Principal Engineer" — audits GitHub repos for architecture issues, OWASP risks and leaked credentials.</p>
+                    <ul class="tech-stack"><li>FastAPI</li><li>Gemini 2.5 Flash</li><li>MongoDB Atlas</li><li>GitHub API</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/cd2blaster/hoyahack2026-project" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Principal-level repo audits (security, architecture, code quality) take 4–8 hours of senior-engineer time per repository; static analysis misses the nuance.</p>
+                        <h4>What I built</h4>
+                        <p>Authored the PRD and designed the architecture for an autonomous auditing agent that goes beyond linting — flagging SQL injection, XSS, credential leakage, and recommending scalability changes like microservice boundaries.</p>
+                        <h4>Outcome</h4>
+                        <p>Foundational architecture built and launched at HoyaHacks 2026.</p>
+                        <h4>My role</h4>
+                        <p>AI architect &amp; technical lead.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · FastAPI · Gemini 2.5 Flash · MongoDB Atlas · GitHub API</p>
+                    </template>
+                </article>
 
-                <div class="project-card" data-category="ai">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">VT-SaiBER - Agentic AI Cybersecurity Platform</h3>
-                        <p class="project-description">An advanced cybersecurity platform combining AI agent orchestration with network reconnaissance capabilities. Features specialized "Avenger" agents that work collaboratively to conduct comprehensive security assessments through natural language commands with built-in ethical scanning controls.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Google ADK</span>
-                            <span class="tech-tag">Nmap</span>
-                            <span class="tech-tag">FastMCP</span>
-                            <span class="tech-tag">Streamlit</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/micccon/VT-SaiBER" class="project-link">View Code</a>
-                        </div>
+                <article class="project-card card spotlight" id="project-indicon" data-category="research">
+                    <div class="project-top"><span class="award-badge">📄 IEEE Published</span><time class="project-date">Nov 2023</time></div>
+                    <h3 class="project-title">Low-light Traffic Sign Detection</h3>
+                    <p class="project-tagline">IEEE INDICON — YOLOv9 + GANs for Indian roads at night and in fog. <strong>mAP 0.948</strong> vs YOLOv5's 0.651.</p>
+                    <ul class="tech-stack"><li>YOLOv9</li><li>GANs</li><li>PyTorch</li><li>OpenCV</li></ul>
+                    <div class="project-links">
+                        <a href="https://ieeexplore.ieee.org/document/10958261" class="project-link" target="_blank" rel="noopener">Paper ↗</a>
+                        <a href="https://github.com/sudip-manchare/Traffic_sign_detection" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Vision models for autonomous systems degrade badly in low light and fog — a real safety gap for traffic-sign detection.</p>
+                        <h4>What I built</h4>
+                        <p>A detection pipeline on YOLOv9, combined with GAN-based enhancement and tuned to extract deeper spatial features in noisy conditions, tailored to Indian road signs. Bachelor's thesis.</p>
+                        <h4>Outcome</h4>
+                        <p><strong>mAP 0.948</strong>, beating YOLOv5 (0.651) and Dense-RefineDet (0.820). Published at IEEE INDICON 2024.</p>
+                        <h4>My role</h4>
+                        <p>Computer vision researcher.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · YOLOv9 · GANs · PyTorch · TensorFlow · OpenCV</p>
+                    </template>
+                </article>
 
-                <div class="project-card" data-category="ai">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">SnowFlow AI - Financial Document Processing</h3>
-                        <p class="project-description">An AI-powered platform that automatically extracts, analyzes, and structures financial data from various document formats (PDFs, images, statements) and ingests it into Snowflake. Features LangGraph-based workflow orchestration with automatic database schema generation.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">FastAPI</span>
-                            <span class="tech-tag">Google Gemini</span>
-                            <span class="tech-tag">LandingAI</span>
-                            <span class="tech-tag">Snowflake</span>
-                            <span class="tech-tag">React</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/dharaneesh71/Financeflow_ai" class="project-link">View Code</a>
-                        </div>
+                <article class="project-card card spotlight" id="project-icbai" data-category="research">
+                    <div class="project-top"><span class="award-badge">📄 Published</span><time class="project-date">Jul 2023</time></div>
+                    <h3 class="project-title">Hierarchical Transfer Learning for Demand Forecasting</h3>
+                    <p class="project-tagline">ICBAI — a CNN encoder-decoder that learns across daily → weekly sales hierarchies and beats direct daily forecasting.</p>
+                    <ul class="tech-stack"><li>CNN encoder-decoder</li><li>PyTorch</li><li>TensorFlow</li><li>NumPy</li></ul>
+                    <div class="project-links">
+                        <a href="https://mgmt.iisc.ac.in/orsi-ka/index.html" class="project-link" target="_blank" rel="noopener">Conference ↗</a>
+                        <a href="https://www.kaggle.com/datasets/sudipmanchare/simulated-sales-data-with-timeseries-features" class="project-link" target="_blank" rel="noopener">Dataset ↗</a>
+                        <button class="project-more" type="button">Details →</button>
                     </div>
-                </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Retail sales are naturally hierarchical in time and geography, but standard models forecast each level independently and lose that signal.</p>
+                        <h4>What I built</h4>
+                        <p>Co-authored research at Jio Platforms: an encoder compresses daily series into weekly representations, and transferred weights let a decoder reconstruct day-level forecasts from weekly inputs. I synthesized the tunable mock sales datasets (trend + weekly seasonality + noise, 2017–2022) and implemented the statistical validation tests.</p>
+                        <h4>Outcome</h4>
+                        <p>Weekly-aggregate and daily-disaggregate errors both beat standard baselines. Published; datasets released on GitHub and Kaggle.</p>
+                        <h4>My role</h4>
+                        <p>Co-author.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · PyTorch · TensorFlow · NumPy · statistical testing</p>
+                    </template>
+                </article>
+
+                <article class="project-card card spotlight" id="project-nba" data-category="ai">
+                    <div class="project-top"><span class="award-badge badge-soft">IBM SkillsBuild</span><time class="project-date">Nov 2025</time></div>
+                    <h3 class="project-title">NBA Marketing AI Dashboard</h3>
+                    <p class="project-tagline">Multi-agent system for NBA marketing directors — fan sentiment, AI event planning and trend forecasting across 30 teams.</p>
+                    <ul class="tech-stack"><li>watsonx.ai</li><li>IBM Granite</li><li>Llama 3.3</li><li>Streamlit</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Alvin9840/NBA-Marketing-AI-Dashboard" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <a href="https://nbamarketingapp.streamlit.app/" class="project-link" target="_blank" rel="noopener">Live ↗</a>
+                        <button class="project-more" type="button">Details →</button>
+                    </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Sports marketing teams sit on fragmented player and fan data that non-technical stakeholders can't act on.</p>
+                        <h4>What I built</h4>
+                        <p>An AI-driven analytics dashboard that structures performance and engagement data for 30 teams and ~570 players (2024-25), with multi-agent sentiment analysis, content planning and predictive trend forecasting.</p>
+                        <h4>Outcome</h4>
+                        <p>Deployed as a submission to the IBM SkillsBuild Immersive Learning Hackathon.</p>
+                        <h4>My role</h4>
+                        <p>Data &amp; AI developer.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · watsonx.ai · IBM Granite · Llama 3.3 · Pandas · Streamlit</p>
+                    </template>
+                </article>
+
+                <article class="project-card card spotlight" id="project-airline" data-category="ai">
+                    <div class="project-top"><span class="award-badge badge-soft">Google DevFest</span><time class="project-date">Oct 2025</time></div>
+                    <h3 class="project-title">Airline Loyalty Agent</h3>
+                    <p class="project-tagline">An ADK + Gemini agent that checks discount eligibility, handles tier upgrades, and sends personalized booking nudges.</p>
+                    <ul class="tech-stack"><li>Google ADK</li><li>Gemini 2.5 Flash</li><li>Streamlit</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/wenjiaw133/my-agent-project" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
+                    </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Loyalty programs are complex, and scripted chatbots can't handle nuanced passenger requests or contextual rewards.</p>
+                        <h4>What I built</h4>
+                        <p>Agentic workflows on Google's Agent Development Kit, using Gemini 2.5 Flash for fast multi-turn reasoning over tier upgrades, redemptions and eligibility checks.</p>
+                        <h4>Outcome</h4>
+                        <p>Prototyped during Google DevFest at George Washington University.</p>
+                        <h4>My role</h4>
+                        <p>AI agent developer.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · Google ADK · Gemini 2.5 Flash · Streamlit</p>
+                    </template>
+                </article>
+
+                <article class="project-card card spotlight" id="project-lstm" data-category="ai research">
+                    <div class="project-top"><time class="project-date">Sep 2023</time></div>
+                    <h3 class="project-title">LSTM Financial Forecasting</h3>
+                    <p class="project-tagline">Autoregressive multi-step stock forecasting with sliding windows, benchmarked on Reliance Industries.</p>
+                    <ul class="tech-stack"><li>TensorFlow / Keras</li><li>LSTM</li><li>Pandas</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/sudip-manchare/LSTM-time-series" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
+                    </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Traditional regression misses the long-range temporal dependencies in market data.</p>
+                        <h4>What I built</h4>
+                        <p>An LSTM pipeline with a sliding-window mechanism that predicts future n-day windows by recursively feeding its own predictions back into the input sequence.</p>
+                        <h4>Outcome</h4>
+                        <p>Demonstrated recurrent networks mapping non-linear market trends over sequential windows.</p>
+                        <h4>My role</h4>
+                        <p>Machine learning engineer.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · TensorFlow / Keras · LSTM · Pandas · NumPy</p>
+                    </template>
+                </article>
+
+                <article class="project-card card spotlight" id="project-videochat" data-category="fullstack">
+                    <div class="project-top"><time class="project-date">Nov 2023</time></div>
+                    <h3 class="project-title">Real-time Video Conferencing</h3>
+                    <p class="project-tagline">Browser-based multi-user video rooms with sub-second latency and zero installs.</p>
+                    <ul class="tech-stack"><li>Django</li><li>JavaScript</li><li>Agora WebRTC</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/sudip-manchare/videochat" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
+                    </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>Web apps often need embedded, low-latency calls without forcing users to install native clients.</p>
+                        <h4>What I built</h4>
+                        <p>A Django app handling routing and session state, with the Agora.io SDK on the frontend for WebRTC — offloading media routing instead of hand-rolling signaling servers.</p>
+                        <h4>Outcome</h4>
+                        <p>Deployed with multi-user rooms and real-time controls (mute, video toggle, leave).</p>
+                        <h4>My role</h4>
+                        <p>Full-stack developer.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">Python · Django · JavaScript · HTML/CSS · Agora.io SDK</p>
+                    </template>
+                </article>
+
+                <article class="project-card card spotlight" id="project-ecell" data-category="fullstack">
+                    <div class="project-top"><time class="project-date">Sep 2023</time></div>
+                    <h3 class="project-title">E-Cell IITG Website</h3>
+                    <p class="project-tagline">Resources portal for IIT Guwahati's Entrepreneurship Cell — fast, responsive, framework-free.</p>
+                    <ul class="tech-stack"><li>HTML5</li><li>CSS3</li><li>UI/UX</li></ul>
+                    <div class="project-links">
+                        <a href="https://github.com/sudip-manchare/E-cell-website" class="project-link" target="_blank" rel="noopener">Code ↗</a>
+                        <button class="project-more" type="button">Details →</button>
+                    </div>
+                    <template class="project-details">
+                        <h4>Problem</h4>
+                        <p>The E-Cell needed a central hub for resources, community and events.</p>
+                        <h4>What I built</h4>
+                        <p>The static frontend for the Resources portal, focused on responsive layouts and lightweight CSS for fast loads on any student device.</p>
+                        <h4>Outcome</h4>
+                        <p>Integrated into the live E-Cell IITG website.</p>
+                        <h4>My role</h4>
+                        <p>Frontend developer.</p>
+                        <h4>Full stack</h4>
+                        <p class="mono">HTML5 · CSS3 · UI/UX design</p>
+                    </template>
+                </article>
+            </div>
+            <div class="projects-more-wrap">
+                <button class="btn btn-ghost" id="projects-more" type="button" hidden>Show more</button>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- Skills -->
     <section id="skills" class="skills">
         <div class="container">
-            <h2 class="section-title fade-in">Skills &amp; Expertise</h2>
-            <div class="skills-categories fade-in">
-                <div class="skill-category">
-                    <h3>Frontend Development</h3>
-                    <div class="skill-list">
-                        <span class="skill-item">HTML</span>
-                        <span class="skill-item">CSS</span>
-                        <span class="skill-item">Tailwind CSS</span>
-                        <span class="skill-item">JavaScript</span>
-                        <span class="skill-item">TypeScript</span>
-                        <span class="skill-item">React</span>
-                        <span class="skill-item">Next.js</span>
-                    </div>
+            <div class="section-head reveal">
+                <p class="section-eyebrow">// 04 — skills</p>
+                <h2 class="section-title">Stack</h2>
+            </div>
+            <div class="code-window reveal">
+                <div class="code-bar">
+                    <span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="code-file">skills.json</span>
+                    <button class="code-copy" id="skills-copy" type="button"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button>
                 </div>
-
-                <div class="skill-category">
-                    <h3>Backend Development</h3>
-                    <div class="skill-list">
-                        <span class="skill-item">Python</span>
-                        <span class="skill-item">Django</span>
-                        <span class="skill-item">FastAPI</span>
-                        <span class="skill-item">Streamlit</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>AI &amp; Machine Learning</h3>
-                    <div class="skill-list">
-                        <span class="skill-item">Machine Learning</span>
-                        <span class="skill-item">TensorFlow</span>
-                        <span class="skill-item">PyTorch</span>
-                        <span class="skill-item">Generative AI</span>
-                        <span class="skill-item">Google Gemini</span>
-                        <span class="skill-item">IBM Granite</span>
-                        <span class="skill-item">Llama</span>
-                        <span class="skill-item">YOLO</span>
-                        <span class="skill-item">Google ADK</span>
-                        <span class="skill-item">LandingAI</span>
-                        <span class="skill-item">watsonx.ai</span>
-                        <span class="skill-item">NumPy</span>
-                        <span class="skill-item">Pandas</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>Cloud &amp; DevOps</h3>
-                    <div class="skill-list">
-                        <span class="skill-item">Amazon Web Services</span>
-                        <span class="skill-item">Google Cloud Platform</span>
-                        <span class="skill-item">Microsoft Azure</span>
-                        <span class="skill-item">Docker</span>
-                        <span class="skill-item">Turborepo</span>
-                        <span class="skill-item">Bun</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>Databases</h3>
-                    <div class="skill-list">
-                        <span class="skill-item">PostgreSQL</span>
-                        <span class="skill-item">MySQL</span>
-                        <span class="skill-item">MongoDB</span>
-                        <span class="skill-item">Snowflake</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>Tools &amp; APIs</h3>
-                    <div class="skill-list">
-                        <span class="skill-item">GitHub API</span>
-                        <span class="skill-item">ESLint</span>
-                        <span class="skill-item">FastMCP</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3>Soft Skills</h3>
-                    <div class="skill-list">
-                        <span class="skill-item">Leadership</span>
-                        <span class="skill-item">Problem Solving</span>
-                        <span class="skill-item">Communication</span>
-                        <span class="skill-item">Mentoring</span>
-                        <span class="skill-item">Agile/Scrum</span>
-                        <span class="skill-item">Code Review</span>
-                    </div>
+                <div class="code" id="skills-code" role="region" aria-label="Skills as JSON">
+<span class="ln"><span class="p">{</span></span>
+<span class="ln i1"><span class="c">// what I reach for</span></span>
+<span class="ln i1"><span class="k">"languages"</span><span class="p">: [</span><span class="s">"Python"</span><span class="p">, </span><span class="s">"TypeScript"</span><span class="p">, </span><span class="s">"JavaScript"</span><span class="p">, </span><span class="s">"SQL"</span><span class="p">, </span><span class="s">"HTML/CSS"</span><span class="p">],</span></span>
+<span class="ln i1"><span class="k">"agents_llms"</span><span class="p">: [</span><span class="s">"LangGraph"</span><span class="p">, </span><span class="s">"LangChain"</span><span class="p">, </span><span class="s">"Google ADK"</span><span class="p">, </span><span class="s">"FastMCP"</span><span class="p">, </span><span class="s">"RAG"</span><span class="p">, </span><span class="s">"ReAct"</span><span class="p">, </span><span class="s">"Gemini"</span><span class="p">, </span><span class="s">"OpenAI / Azure OpenAI"</span><span class="p">, </span><span class="s">"Gemma"</span><span class="p">, </span><span class="s">"Llama"</span><span class="p">, </span><span class="s">"IBM Granite"</span><span class="p">, </span><span class="s">"LiteLLM"</span><span class="p">, </span><span class="s">"OpenRouter"</span><span class="p">, </span><span class="s">"Vapi AI"</span><span class="p">],</span></span>
+<span class="ln i1"><span class="k">"ml_cv"</span><span class="p">: [</span><span class="s">"PyTorch"</span><span class="p">, </span><span class="s">"TensorFlow / Keras"</span><span class="p">, </span><span class="s">"scikit-learn"</span><span class="p">, </span><span class="s">"YOLOv9"</span><span class="p">, </span><span class="s">"OpenCV"</span><span class="p">, </span><span class="s">"Fast-ReID"</span><span class="p">, </span><span class="s">"NumPy"</span><span class="p">, </span><span class="s">"Pandas"</span><span class="p">],</span></span>
+<span class="ln i1"><span class="k">"backend"</span><span class="p">: [</span><span class="s">"FastAPI"</span><span class="p">, </span><span class="s">"Django"</span><span class="p">, </span><span class="s">"Node.js"</span><span class="p">, </span><span class="s">"SQLAlchemy"</span><span class="p">, </span><span class="s">"Pytest"</span><span class="p">],</span></span>
+<span class="ln i1"><span class="k">"frontend"</span><span class="p">: [</span><span class="s">"React"</span><span class="p">, </span><span class="s">"Next.js"</span><span class="p">, </span><span class="s">"Angular"</span><span class="p">, </span><span class="s">"Tailwind CSS"</span><span class="p">, </span><span class="s">"Streamlit"</span><span class="p">],</span></span>
+<span class="ln i1"><span class="k">"data"</span><span class="p">: [</span><span class="s">"PostgreSQL"</span><span class="p">, </span><span class="s">"MongoDB Atlas (+ Vector Search)"</span><span class="p">, </span><span class="s">"ChromaDB"</span><span class="p">, </span><span class="s">"Snowflake"</span><span class="p">, </span><span class="s">"SQLite"</span><span class="p">, </span><span class="s">"MySQL"</span><span class="p">],</span></span>
+<span class="ln i1"><span class="k">"cloud_devops"</span><span class="p">: [</span><span class="s">"Azure"</span><span class="p">, </span><span class="s">"GCP"</span><span class="p">, </span><span class="s">"AWS"</span><span class="p">, </span><span class="s">"DigitalOcean"</span><span class="p">, </span><span class="s">"Docker"</span><span class="p">, </span><span class="s">"Kubernetes"</span><span class="p">, </span><span class="s">"Daytona"</span><span class="p">],</span></span>
+<span class="ln i1"><span class="k">"tools"</span><span class="p">: [</span><span class="s">"Git"</span><span class="p">, </span><span class="s">"GitHub Apps / API"</span><span class="p">, </span><span class="s">"Turborepo"</span><span class="p">, </span><span class="s">"Bun"</span><span class="p">, </span><span class="s">"ESLint"</span><span class="p">]</span></span>
+<span class="ln"><span class="p">}</span></span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Contact -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title fade-in">Get In Touch</h2>
-            <div class="contact-content fade-in">
-                <div class="contact-info">
-                    <h3>Let's Work Together</h3>
-                    <div class="availability-badge">
-                      <span class="availability-dot" aria-hidden="true"></span>
-                      <span>Available for full-time roles — June 2027</span>
-                    </div>
-                    <p>I'm always interested in new opportunities and exciting projects. I'm also actively looking for full-time AI and Software Engineering roles in Agentic AI, GenAI, or Applied ML starting June 2027. Want to discuss? I'd love to hear from you!</p>
-                    
-                    <div class="contact-links">
-                        <a href="mailto:sudip.manchare@gmail.com" class="contact-link">
-                            <span>@</span>
-                            <span>Email</span>
-                        </a>
-                        <a href="https://linkedin.com/in/sudipmanchare" class="contact-link" target="_blank">
-                            <span>in</span>
-                            <span>LinkedIn</span>
-                        </a>
-                        <a href="https://github.com/sudip-manchare" class="contact-link" target="_blank">
-                            <span>&lt;/&gt;</span>
-                            <span>GitHub</span>
-                        </a>
-                    </div>
+            <div class="contact-card card reveal">
+                <p class="section-eyebrow">// 05 — contact</p>
+                <h2 class="contact-title">Let's build something <span class="name-gradient">agentic</span>.</h2>
+                <p class="status-pill"><span class="pulse-dot" aria-hidden="true"></span>Available for full-time roles — June 2027</p>
+                <p class="contact-pitch">Looking for AI / software engineering roles in agentic AI, gen-AI or applied ML. If you're building something ambitious, I'd love to hear about it.</p>
+                <div class="contact-actions">
+                    <a href="mailto:sudip.manchare@gmail.com" class="btn btn-primary" data-copy-email>
+                        <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>sudip.manchare@gmail.com
+                    </a>
+                    <a href="https://linkedin.com/in/sudipmanchare" class="btn btn-ghost" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+                    <a href="https://github.com/sudip-manchare" class="btn btn-ghost" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+                    <a href="https://www.rezume.so/sudip" class="btn btn-ghost" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Résumé</a>
                 </div>
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
-    <footer>
+    <footer class="footer">
         <div class="footer-content">
+            <p>&copy; <span id="year">2026</span> Sudip Manchare</p>
+            <p class="footer-built mono">Built with vanilla HTML/CSS/JS — no frameworks.</p>
             <div class="social-links">
-                <a href="https://github.com/sudip-manchare" class="social-link" target="_blank" aria-label="GitHub">&lt;/&gt;</a>
-                <a href="https://linkedin.com/in/sudipmanchare" class="social-link" target="_blank" aria-label="LinkedIn">in</a>
-                <a href="https://x.com/su66399" class="social-link" target="_blank" aria-label="Twitter">𝕏</a>
-                <a href="mailto:sudip.manchare@gmail.com" class="social-link" aria-label="Email">@</a>
+                <a href="https://github.com/sudip-manchare" class="icon-btn" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+                <a href="https://linkedin.com/in/sudipmanchare" class="icon-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+                <a href="https://x.com/su66399" class="icon-btn" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></a>
+                <a href="mailto:sudip.manchare@gmail.com" class="icon-btn" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+                <span class="footer-kbd mono"><kbd data-mod>⌘</kbd><kbd>K</kbd></span>
             </div>
-            <p>&copy; 2026 Sudip Manchare. All rights reserved.</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- Project details dialog -->
+    <dialog id="project-dialog" class="modal" aria-labelledby="project-dialog-title">
+        <div class="modal-inner">
+            <button class="icon-btn modal-close" type="button" aria-label="Close" data-close><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+            <div class="modal-badge" id="project-dialog-badge"></div>
+            <h3 id="project-dialog-title"></h3>
+            <div class="modal-body" id="project-dialog-body"></div>
+            <div class="project-links" id="project-dialog-links"></div>
+        </div>
+    </dialog>
+
+    <!-- Command palette -->
+    <dialog id="cmdk" class="cmdk" aria-label="Command palette">
+        <div class="cmdk-inner">
+            <div class="cmdk-search">
+                <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+                <input id="cmdk-input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false"
+                       role="combobox" aria-expanded="true" aria-controls="cmdk-list" aria-autocomplete="list">
+                <kbd>esc</kbd>
+            </div>
+            <ul id="cmdk-list" class="cmdk-list" role="listbox" aria-label="Commands"></ul>
+            <div class="cmdk-foot mono"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span><kbd>esc</kbd> close</span></div>
+        </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
